@@ -56,7 +56,7 @@ This is our bare minimum feature set, a few features will following along:
 Collapse was created by Benni Mack and is maintained by
 [b13 GmbH](https://b13.com/?utm_source=collapse&utm_medium=readme), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=collapse&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=collapse&utm_medium=readme)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
