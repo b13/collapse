@@ -21,20 +21,31 @@ import DocumentService from '@typo3/core/document-service.js';
         substituteNode.innerHTML = '<strong>' + substituteContent['title'] + '</strong>' + ' ' + substituteContent['type'];
         substituteNode.classList.add('p-2');
 
+        const target = document.querySelector(btn.dataset.bsTarget);
+
         // Update the correct status as we are unable to modify the templates
-        document.querySelector(btn.dataset.bsTarget).classList.add('collapse');
+        target.classList.add('collapse');
         if (btn.getAttribute('aria-expanded') == 'true') {
-          document.querySelector(btn.dataset.bsTarget).classList.add('show');
+          target.classList.add('show');
           substituteNode.classList.add('d-none');
         }
         // Add event handles to update BE_USERs->uc when collapse/show is used
+        // Bootstrap collapse events bubble: ignore events of nested elements
+        // (e.g. content elements inside a container), otherwise the state of
+        // the parent element would be modified as well.
         // The CE is expanded again
-        document.querySelector(btn.dataset.bsTarget).addEventListener('show.bs.collapse', () => {
+        target.addEventListener('show.bs.collapse', (event) => {
+          if (event.target !== target) {
+            return;
+          }
           Persistent.removeFromList('B13.Collapse', btn.dataset.b13Collapse);
           substituteNode.classList.add('d-none');
         });
         // The CE is about to be collapsed
-        document.querySelector(btn.dataset.bsTarget).addEventListener('hide.bs.collapse', () => {
+        target.addEventListener('hide.bs.collapse', (event) => {
+          if (event.target !== target) {
+            return;
+          }
           if (Persistent.isset('B13.Collapse') === false) {
             Persistent.set('B13.Collapse','');
           }
@@ -43,6 +54,6 @@ import DocumentService from '@typo3/core/document-service.js';
         });
 
         // Add the substitute content
-        document.querySelector(btn.dataset.bsTarget).parentNode.prepend(substituteNode);
+        target.parentNode.prepend(substituteNode);
       });
     });

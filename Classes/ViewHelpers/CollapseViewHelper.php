@@ -35,7 +35,7 @@ class CollapseViewHelper extends AbstractViewHelper
 
         $iconFactory = GeneralUtility::makeInstance(IconFactory::class);
 
-        if ($type instanceof GridColumnItem && !$type instanceof ContainerGridColumnItem && $this->isEnabledForCType($row)) {
+        if ($type instanceof GridColumnItem && $this->isEnabledForCType($row)) {
             $recordTitle = BackendUtility::getRecordTitle('tt_content', $row);
             $typeLabel = $this->getTypeLabel($row);
             $isCollapsed = in_array($contentElementId, $this->getCollapsedItems(), true);
