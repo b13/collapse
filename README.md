@@ -52,13 +52,6 @@ Both options can be used independently or combined.
 As with any Page TSconfig, the configuration can differ per page tree and
 can be overridden per user or group via User TSconfig (`page.mod.web_layout...`).
 
-## Further Development
-
-This is our bare minimum feature set, a few features will follow:
-
-* Disable collapsing in User Settings
-* Customizable preview in collapsed state
-
 ## Credits
 
 Collapse was created by Benni Mack and is maintained by
