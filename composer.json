@@ -3,7 +3,7 @@
     "description": "Collapse large content element previews in TYPO3's Page Module",
     "homepage": "https://b13.com/typo3-extensions/collapse?utm_source=packagist&utm_medium=referral&utm_campaign=collapse",
     "support": {
-        "docs": "https://github.com/b13/collapse#readme",
+        "docs": "https://b13.com/typo3-extensions/collapse?utm_source=packagist&utm_medium=referral&utm_campaign=collapse",
         "source": "https://github.com/b13/collapse",
         "issues": "https://github.com/b13/collapse/issues"
     },
