@@ -12,6 +12,7 @@
         "GPL-2.0-or-later"
     ],
     "require": {
+        "typo3/cms-core": "^13.4 || ^14.3",
         "typo3/cms-backend": "^13.4 || ^14.3"
     },
     "autoload": {
@@ -22,7 +23,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "collapse",
-            "version": "3.1.1",
+            "version": "3.1.2",
             "Package": {
                 "providesPackages": {}
             }
