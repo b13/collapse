@@ -17,6 +17,14 @@ You can also download the extension from the
 [TYPO3 Extension Repository](https://extensions.typo3.org/extension/collapse/)
 and activate it in the Extension Manager of your TYPO3 installation.
 
+## Requirements
+
+| Extension version | TYPO3 versions |
+|-------------------|----------------|
+| 3.x               | v13.4, v14.3   |
+| 2.x               | v12.4, v13.4   |
+| 1.x               | v11.5          |
+
 ## Usage
 
 No configuration is needed. By default, all content elements can be collapsed.
@@ -43,13 +51,6 @@ Both options can be used independently or combined.
 
 As with any Page TSconfig, the configuration can differ per page tree and
 can be overridden per user or group via User TSconfig (`page.mod.web_layout...`).
-
-## Futher Development
-
-This is our bare minimum feature set, a few features will following along:
-
-* Disable collapsing in User Settings
-* Customizable preview in collapsed state
 
 ## Credits
 
